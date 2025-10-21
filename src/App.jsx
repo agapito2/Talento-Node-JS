@@ -1,8 +1,10 @@
-import { BrowserRouter, Routes } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import {ItemDetailContainer} from "./components/ItemDetailContainer/ItemDetailContainer";
 import './App.css'
 import {Nav} from "./components/Nav/Nav";
 import { ItemListContainer } from './components/ItemListContainer/ItemListContainer'
 import { CartProvider } from './context/CartContext/CartProvider';
+
 
 function App() {
   return (

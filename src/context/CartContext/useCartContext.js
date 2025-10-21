@@ -1,6 +1,6 @@
 import { useContext } from "react"
 import { CartContext } from "./CartContext"
 
-export const userCartContext = () => {
+export const useCartContext = () => {
     return useContext(CartContext)
 }

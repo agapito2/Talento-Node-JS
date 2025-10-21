@@ -1,8 +1,8 @@
-import { userCartContext } from "../../context/CartContext/useCartContext";
+import { useCartContext } from "../../context/CartContext/useCartContext";
 import { Item } from "../Item/Item";
 
 export const ItemDetail = ({ detail }) => {
-  const {addItem } = userCartContext();
+  const {addItem } = useCartContext();
 
   return (
     //Si ustedes deciden NO reutilizar el componente Item y aca hacer

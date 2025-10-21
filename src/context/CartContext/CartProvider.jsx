@@ -2,7 +2,7 @@ import { useState } from "react";
 import { CartContext } from "./CartContext";
 
 export const CartProvider = ({children }) => {
-    const [cart, setCart] = useState()
+    const [cart, setCart] = useState([])
 
     const exists =(id) => {
         const exist = cart.some(p=> p.id === id)
@@ -37,5 +37,5 @@ export const CartProvider = ({children }) => {
         
     }
 
-    return <CartContext.Provider value={{}}>{children}</CartContext.Provider>;
+    return <CartContext.Provider value={values}>{children}</CartContext.Provider>;
 };
